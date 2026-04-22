@@ -32,8 +32,9 @@ Extrapolons donc avec certaines valeurs :
 | IINST | PAPP | Remarques |
 |:--------:|:--------:|:-------- |
 | 0 | 100    | Consommation des équipements électrique de l'habitat |
-| 0 | 50     | Des équipements se sont éteint ou la puissance solaire a augmentée |
+| 0 | 50     | Des équipements se sont mis à l'arrêt ou la puissance solaire a augmentée |
 | 1 | 240    | Des équipements se sont mis en marche ou la puissance solaire a diminuée |
 | 2 | 480    | Des équipements se sont mis en marche ou la puissance solaire a diminuée |
+| 0 | 0    | Des équipements se sont mis à l'arrêt ou la puissance solaire a augmentée |
 
 #### Auteur : *Sébastien DALIGAULT*. 
