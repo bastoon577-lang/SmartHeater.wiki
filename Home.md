@@ -17,7 +17,7 @@ Par sa modeste contribution, ce projet permet de gommer ces aspects sur une inst
  * Consommant le maximum de l'énergie solaire disponible sur le réseau,
  * Minimisant la consommation énergétique liée au chauffe eau vis à vis du fournisseur d'électricité.
 
-Ce projet est construit autour d'un mécanisme de pilotage ON/OFF du ballon d'eau chaude (minimisant les coûts du projet) et j'insiste sur le fait qu'il n'effectue pas de régulation de puissance de celui-ci !!!
+Ce projet est construit autour d'un mécanisme de pilotage ON/OFF du ballon d'eau chaude (minimisant les coûts du projet) et j'insiste sur le fait qu'il n'effectue pas de régulation de puissance !!!
 
 Travaillant de paire avec le [Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki), le SmartHeater effectue l'analyse des données TIC du compteur Linky et pilote le ballon d'eau chaude dont voici quelques scenarii:
 
