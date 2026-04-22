@@ -9,7 +9,7 @@ Donnant accès à la consommation de l'habitat vis à vis du fournisseur, les do
 Pour faire simple:
  * Si la consommation de l'habitat (tout équipements confondus) consomme 1500 VA,
  * Si les panneaux solaires fournissent une puissance de 1000 VA,
- * Alors le compteur Linky doit fournir le reste et la valeur PAPP prend alors 500 VA $`\(1+x)^2`$
+ * Alors le compteur Linky doit fournir le reste et la valeur PAPP prend alors 500 VA  $`\sqrt{3x-1}+(1+x)^2`$
 
 | Puissance solaire | Puissance Linky | PAPP
 | 1000 | 1000 | Full    | Dislike
