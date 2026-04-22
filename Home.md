@@ -9,7 +9,7 @@ Bien qu'intéressant pour l'alimentation des équipements de tous les jours (box
 
 Le reste de la production solaire étant distribuée à titre gratuit (par vos soins) sur le réseau de transport d'électricité pour alimenter votre voisin (qui paye cette énergie à son fournisseur d'électricité).
 
-<img width="771" height="656" alt="Modèle 1" src="https://github.com/user-attachments/assets/bef2c28c-98da-4fb1-8e85-9d1c0f9d44d4" />
+<img width="771" height="550" alt="Modèle 1" src="https://github.com/user-attachments/assets/bef2c28c-98da-4fb1-8e85-9d1c0f9d44d4" />
 
 ## Principe de fonctionnement du SmartHeater
 
