@@ -14,7 +14,7 @@ Le reste de la production solaire étant distribuée à titre gratuit (par vos s
 ## Principe de fonctionnement du SmartHeater
 
 Par sa modeste contribution, ce projet permet de gommer ces aspects sur une installation solaire minimale "dépourvue d'intelligence" :
- * En consommant le maximum de l'énergie solaire disponible sur le réseau,
+ * Consommant le maximum de l'énergie solaire disponible sur le réseau,
  * Minimisant la consommation énergétique liée au chauffe eau vis à vis du fournisseur d'électricité.
 
 Ce projet est construit autour d'un mécanisme de pilotage ON/OFF du ballon d'eau chaude (minimisant les coûts du projet) et j'insiste sur le fait qu'il n'effectue pas de régulation de puissance de celui-ci !!!
