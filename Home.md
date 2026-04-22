@@ -5,13 +5,23 @@
 L'intégration de panneaux solaires sur l'installation électrique de l'habitat permet une diminution certaine des coûts de l'électricité; à condition que l'énergie produite par les panneaux soit utilisée par l'habitat.
 Bien qu'intéressant pour l'alimentation des équipements de tous les jours (box internet, VMC, frigo, etc.) ceux ci ne représentent qu'une infime part de la consommation énergétique:
 
-`TOUT SIMPLEMENT : QUELQUES DIZAINES DE WATTS FACE A UNE INSTALLATION SOLAIRE POUVANT FOURNIR DES KILO WATTS !`
+`TOUT SIMPLEMENT : QUELQUES DIZAINES DE WATTS FACE A UNE INSTALLATION SOLAIRE POUVANT FOURNIR DES KILOWATTS !`
+
+Le reste de la production solaire étant distribuée à titre gratuit (par vos soins) sur le réseau de transport d'électricité pour alimenter votre voisin (qui paye cette énergie à son fournisseur d'électricité.
 
 <img width="771" height="656" alt="Modèle 1" src="https://github.com/user-attachments/assets/bef2c28c-98da-4fb1-8e85-9d1c0f9d44d4" />
 
-## Principe de fonctionnement
+## Principe de fonctionnement du SmartHeater
 
-Le ballon connecté est un mécanisme "intelligent" capable de piloter l'alimentation du ballon d'eau chaude en minimisant la consommation provenant du fournisseur d'énergie, mais aussi, éviter de donner à titre gratuit l'énergie produite au fournisseur.
+Par sa modeste contribution, ce projet permet de gommer ces aspects sur une installation solaire minimale "dépourvue d'intelligence" :
+ * En consommant le maximum de l'énergie solaire disponible sur le réseau,
+ * Minimisant la consommation énergétique liée au chauffe eau vis à vis du fournisseur d'électricité.
+
+Ce projet est construit autour d'un mécanisme de pilotage ON/OFF du ballon d'eau chaude (minimisant les coûts du projet) et j'insiste sur le fait qu'il n'effectue pas de régulation de puissance de celui-ci !!!
+
+Travaillant de paire avec le [Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki), le SmartHeater effectue l'analyse des données TIC du compteur Linky.
+
+<img width="1055" height="656" alt="Comportement fin de journée" src="https://github.com/user-attachments/assets/1fe99a25-cfd8-4ec1-8bdf-a0d7372c1d22" />
 
 Ce mécanisme fonctionne sans communication avec les équipements de production solaire et extrapole les données issues du compteur Linky afin de minimiser l'absorption d'énergie provenant de celui-ci.
 
