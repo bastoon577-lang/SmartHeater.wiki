@@ -29,7 +29,6 @@ Travaillant de paire avec le [Module TIC](https://github.com/bastoon577-lang/Mod
 
 <img width="1055" height="550" alt="Comportement parasite habitat" src="https://github.com/user-attachments/assets/86b101d5-ed7f-46a3-9084-31837bebdf50" />
 
-Ce mécanisme fonctionne sans communication avec les équipements de production solaire et extrapole les données issues du compteur Linky afin de minimiser l'absorption d'énergie provenant du réseau du fournisseur.
-
+Ce mécanisme fonctionne sans communication avec les équipements de production solaire et extrapole les données issues du compteur Linky afin de minimiser l'absorption d'énergie provenant du réseau du fournisseur, pour plus d'informations consulter le [Wiki de stratégie de piloatge](https://github.com/bastoon577-lang/SmartHeater/wiki/Strat%C3%A9gie-de-pilotage).
 
 #### Auteur : *Sébastien DALIGAULT*. 
