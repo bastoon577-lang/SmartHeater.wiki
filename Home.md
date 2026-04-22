@@ -19,20 +19,17 @@ Par sa modeste contribution, ce projet permet de gommer ces aspects sur une inst
 
 Ce projet est construit autour d'un mécanisme de pilotage ON/OFF du ballon d'eau chaude (minimisant les coûts du projet) et j'insiste sur le fait qu'il n'effectue pas de régulation de puissance de celui-ci !!!
 
+Travaillant de paire avec le [Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki), le SmartHeater effectue l'analyse des données TIC du compteur Linky et pilote le ballon d'eau chaude dont voici quelques scenarii:
+
 <img width="1055" height="550" alt="Comportement début de journée" src="https://github.com/user-attachments/assets/0f076923-48b3-4680-8ee6-35f9ac22c28e" />
 
 <img width="1055" height="550" alt="Comportement fin de journée" src="https://github.com/user-attachments/assets/1fe99a25-cfd8-4ec1-8bdf-a0d7372c1d22" />
 
 <img width="1055" height="550" alt="Comportement parasite nuage" src="https://github.com/user-attachments/assets/1760d5f3-8a34-4511-9ba5-ce9e8131cb9b" />
 
+<img width="1055" height="550" alt="Comportement parasite habitat" src="https://github.com/user-attachments/assets/86b101d5-ed7f-46a3-9084-31837bebdf50" />
 
-Travaillant de paire avec le [Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki), le SmartHeater effectue l'analyse des données TIC du compteur Linky.
-
-Ce mécanisme fonctionne sans communication avec les équipements de production solaire et extrapole les données issues du compteur Linky afin de minimiser l'absorption d'énergie provenant de celui-ci.
-
-
-
-
+Ce mécanisme fonctionne sans communication avec les équipements de production solaire et extrapole les données issues du compteur Linky afin de minimiser l'absorption d'énergie provenant du réseau du fournisseur.
 
 
 #### Auteur : *Sébastien DALIGAULT*. 
