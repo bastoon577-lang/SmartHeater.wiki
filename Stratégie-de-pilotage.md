@@ -1,3 +1,5 @@
+## Extrapolation des données
+
 Bien que le concept soit simple, il réside néanmoins une énorme problématique; en effet, le SmartHeater ne peut se fier qu'aux données TIC issues du module TIC, et extrapoler celles-ci.
 
 Donnant accès à la consommation de l'habitat vis à vis du fournisseur, les données TIC exploitables sont:
@@ -36,5 +38,31 @@ Extrapolons donc avec certaines valeurs :
 | 1 | 240    | Des équipements se sont mis en marche ou la puissance solaire a diminuée |
 | 2 | 480    | Des équipements se sont mis en marche ou la puissance solaire a diminuée |
 | 0 | 0    | Des équipements se sont mis à l'arrêt ou la puissance solaire a augmentée |
+| 0 | 0    | Des équipements se sont mis à l'arrêt ou la puissance solaire a augmentée |
+| ... | ...    | ... |
+| 0 | 0    | L'installation solaire à pris le relais (une consommation nul dans l'habitat est peu probable tant de temps |
+
+## Stratégie de pilotage
+
+La stratégie consiste à extrapoler la donnée PAPP issue du bornier TIC Linky puis d'effectuer le pilotage de l'alimentation du ballon d'eau chaude.
+Pour se faire, le SmartHeater à besoin des données suivantes:
+ * Puissance en W (équivalent en VA) du ballon d'eau chaude,
+ * Seuil acceptable d'absorption solaire (en %).
+
+L'algorithme est construit autour du pseudo-code suivant:
+```
+    papp[] -> Tableau de 60 éléments initialisé
+    x -> Index courant dans la table papp
+
+    Une fois par seconde:
+        papp[x] <- PAPP (Linky)
+        x <- x+1
+        papp_moy <- Moyenne_Glissante(papp[])
+        Si papp_moy = 0 :
+            Commuter le ballon (ON)
+        Si papp_moyen > SEUIL :
+            Décommunisation du ballon (OFF)
+```
+
 
 #### Auteur : *Sébastien DALIGAULT*. 
