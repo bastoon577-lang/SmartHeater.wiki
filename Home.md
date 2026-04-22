@@ -21,7 +21,7 @@ Ce projet est construit autour d'un mécanisme de pilotage ON/OFF du ballon d'ea
 
 Travaillant de paire avec le [Module TIC](https://github.com/bastoon577-lang/Module_TIC/wiki), le SmartHeater effectue l'analyse des données TIC du compteur Linky.
 
-<img width="1055" height="656" alt="Comportement fin de journée" src="https://github.com/user-attachments/assets/1fe99a25-cfd8-4ec1-8bdf-a0d7372c1d22" />
+<img width="1055" height="550" alt="Comportement fin de journée" src="https://github.com/user-attachments/assets/1fe99a25-cfd8-4ec1-8bdf-a0d7372c1d22" />
 
 Ce mécanisme fonctionne sans communication avec les équipements de production solaire et extrapole les données issues du compteur Linky afin de minimiser l'absorption d'énergie provenant de celui-ci.
 
