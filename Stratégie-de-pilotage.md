@@ -29,7 +29,7 @@ Rappelons ici que seules les valeurs du bornier TIC Linky sont utilisables dans 
  * Seule la valeur de PAPP est exploitable,
  * L'injection sur le réseau électrique n'est visible que par l'image de la valeur PAPP, lorsque celui-ci est à 0.
 
-Extrapolons donc avec certaines valeurs :
+Extrapolons des données issues du TIC Linky :
 
 | IINST | PAPP | Remarques |
 |:--------:|:--------:|:-------- |
@@ -40,7 +40,7 @@ Extrapolons donc avec certaines valeurs :
 | 0 | 0    | Des équipements se sont mis à l'arrêt ou la puissance solaire a augmentée |
 | 0 | 0    | Des équipements se sont mis à l'arrêt ou la puissance solaire a augmentée |
 | ... | ...    | ... |
-| 0 | 0    | L'installation solaire à pris le relais (une consommation nul dans l'habitat est peu probable tant de temps |
+| 0 | 0    | L'installation solaire à pris le relais (une consommation nulle dans l'habitat est peu probable autant de temps |
 
 ## Stratégie de pilotage
 
