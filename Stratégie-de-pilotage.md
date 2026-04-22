@@ -13,8 +13,9 @@ Pour faire simple:
 >
 > Alors le compteur Linky va fournir le reste et la valeur PAPP prendra 500 VA $(1500-1000)$.
 
-| Puissance solaire | Puissance Linky | PAPP |
-| 1000 | 1000 | 500 |
+| Column 1 | Column 2 | Column 3 |
+|:-------- |:--------:| --------:|
+| Left     | Center   | Right    |
 
 
 
