@@ -40,7 +40,7 @@ Extrapolons des données issues du TIC Linky :
 | 0 | 0    | Des équipements se sont mis à l'arrêt ou la puissance solaire a augmentée |
 | 0 | 0    | Des équipements se sont mis à l'arrêt ou la puissance solaire a augmentée |
 | ... | ...    | ... |
-| 0 | 0    | L'installation solaire à pris le relais (une consommation nulle dans l'habitat est peu probable autant de temps |
+| 0 | 0    | L'installation solaire à pris le relais, une consommation nulle dans l'habitat est peu probable autant de temps |
 
 ## Stratégie de pilotage
 
@@ -51,11 +51,11 @@ Pour se faire, le SmartHeater à besoin des données suivantes:
 
 L'algorithme est construit autour du pseudo-code suivant:
 ```
-    papp[] -> Tableau de 60 éléments initialisé
+    papp[] -> Tableau de 60 éléments initialisés
     x -> Index courant dans la table papp
 
     Une fois par seconde:
-        papp[x] <- PAPP (Linky)
+        papp[x] <- PAPP (issue du Linky)
         x <- x+1
         papp_moy <- Moyenne_Glissante(papp[])
         Si papp_moy = 0 :
@@ -63,6 +63,8 @@ L'algorithme est construit autour du pseudo-code suivant:
         Si papp_moyen > SEUIL :
             Décommunisation du ballon (OFF)
 ```
+
+Une profondeur de 60 éléments sur la table papp[] permet l'établissement d'une moyenne glissante sur 1 minute (1 élément/seconde).
 
 
 #### Auteur : *Sébastien DALIGAULT*. 
