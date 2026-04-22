@@ -4,6 +4,7 @@
 
 L'intégration de panneaux solaires sur l'installation électrique de l'habitat permet une diminution certaine des coûts de l'électricité; à condition que l'énergie produite par les panneaux soit utilisée par l'habitat.
 Bien qu'intéressant pour l'alimentation des équipements de tous les jours (box internet, VMC, frigo, etc.) ceux ci ne représentent qu'une infime part de la consommation énergétique:
+
 `TOUT SIMPLEMENT : QUELQUES DIZAINES DE WATTS FACE A UNE INSTALLATION SOLAIRE POUVANT FOURNIR DES KILO WATTS !`
 
 <img width="771" height="656" alt="Modèle 1" src="https://github.com/user-attachments/assets/bef2c28c-98da-4fb1-8e85-9d1c0f9d44d4" />
