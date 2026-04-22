@@ -22,11 +22,18 @@ En revanche:
 >
 > Alors une injection sur le réseau aura lieue et la valeur PAPP prendra 0 VA.
 
-L'injection sur le réseau électrique est donc indirectement visible par l'image de la valeur PAPP.
+Rappelons ici que seules les valeurs du bornier TIC Linky sont utilisables dans ce concept, et impose que :
+ * La puissance fournie par les panneaux solaires est inexploitable,
+ * Seule la valeur de PAPP est exploitable,
+ * L'injection sur le réseau électrique n'est visible que par l'image de la valeur PAPP, lorsque celui-ci est à 0.
 
-| Column 1 | Column 2 | Column 3 |
-|:-------- |:--------:| --------:|
-| Left     | Center   | Right    |
+Extrapolons donc avec certaines valeurs :
 
+| IINST | PAPP | Remarques |
+|:--------:|:--------:|:-------- |
+| 0 | 100    | Consommation des équipements électrique de l'habitat |
+| 0 | 50     | Des équipements se sont éteint ou la puissance solaire a augmentée |
+| 1 | 240    | Des équipements se sont mis en marche ou la puissance solaire a diminuée |
+| 2 | 480    | Des équipements se sont mis en marche ou la puissance solaire a diminuée |
 
-
+#### Auteur : *Sébastien DALIGAULT*. 
