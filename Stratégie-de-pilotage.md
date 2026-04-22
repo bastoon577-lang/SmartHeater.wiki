@@ -11,7 +11,7 @@ Pour faire simple:
 >
 > Si les panneaux solaires fournissent une puissance de 1000 VA,
 >
-> Alors le compteur Linky va fournir le reste et la valeur PAPP prendra 500 VA $(1500-1000)`$.
+> Alors le compteur Linky va fournir le reste et la valeur PAPP prendra 500 VA $(1500-1000)$.
 
 | Puissance solaire | Puissance Linky | PAPP
 | 1000 | 1000 | Full    | Dislike
