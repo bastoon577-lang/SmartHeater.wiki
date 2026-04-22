@@ -4,9 +4,15 @@ Donnant accès à la consommation de l'habitat vis à vis du fournisseur, les do
  * PAPP, la puissance apparente soutirée sur le réseau,
  * IINST, l'intensité instantanée soutirée sur le réseau.
 
-`Ces données renseignent de l'énergie prélevée sur le réseau pour l'habitat, mais ne renseigne pas de l'énergie injectée sur le réseau`
+`Ces données renseignent de l'énergie prélevée sur le réseau pour l'habitat, mais ne renseignent pas de l'énergie injectée sur le réseau`
 
+Pour faire simple:
+ * Si la consommation de l'habitat (tout équipements confondus) consomme 1500 VA,
+ * Si les panneaux solaires fournissent une puissance de 1000 VA,
+ * Alors le compteur Linky doit fournir le reste et la valeur PAPP prend alors 500 VA $`\(1+x)^2`$
 
+| Puissance solaire | Puissance Linky | PAPP
+| 1000 | 1000 | Full    | Dislike
 
 
 
