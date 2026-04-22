@@ -2,7 +2,7 @@
 
 ## Résolution d'une problématique technique
 
-L'intégration de panneaux solaires sur l'installation électrique de l'habitat permet une diminution certaine des coûts de l'électricité; à condition que l'énergie produite par les panneaux soit utilisée par l'habitat.
+L'intégration de panneaux solaires sur l'installation électrique de l'habitat permet une diminution certaine des coûts de factures d'électricité; à condition que l'énergie produite par les panneaux soit utilisée par l'habitat.
 Bien qu'intéressant pour l'alimentation des équipements de tous les jours (box internet, VMC, frigo, etc.) ceux ci ne représentent qu'une infime part de la consommation énergétique:
 
 `TOUT SIMPLEMENT : QUELQUES DIZAINES DE WATTS FACE A UNE INSTALLATION SOLAIRE POUVANT FOURNIR DES KILOWATTS !`
